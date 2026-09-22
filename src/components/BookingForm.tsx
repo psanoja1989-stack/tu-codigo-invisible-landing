@@ -154,7 +154,7 @@ export function BookingForm({ selected, onSelect }: BookingFormProps) {
   );
 }
 
-function Field({ label, id, error, children }: { label: string; id: string; error: string | undefined; children: ReactNode }) {
+function Field({ label, id, error, children }: { label: string; id: string; error?: string | undefined; children: ReactNode }) {
   return (
     <div>
       <Label htmlFor={id} className="mb-2 block uppercase">{label}</Label>
