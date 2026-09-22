@@ -5,7 +5,7 @@ export const siteConfig = {
   whatsappNumber: "34696568158",
   email: "",
   instagramUrl: "",
-  canonicalBaseUrl: import.meta.env.VITE_SITE_URL?.replace(/\/$/, "") ?? "",
+  canonicalBaseUrl: import.meta.env["VITE_SITE_URL"]?.replace(/\/$/, "") ?? "",
   products: {
     base: {
       value: "Tu Código Invisible — 88 €",

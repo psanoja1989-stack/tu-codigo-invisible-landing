@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useState, type FormEvent, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -45,7 +45,7 @@ export function BookingForm({ selected, onSelect }: BookingFormProps) {
     event.preventDefault();
     setStatus("sending");
     const host = window.location.hostname;
-    const isNetlifyHost = host.endsWith(".netlify.app") || document.documentElement.dataset.netlify === "true";
+    const isNetlifyHost = host.endsWith(".netlify.app") || document.documentElement.dataset["netlify"] === "true";
     if (!isNetlifyHost) {
       setStatus("error");
       return;
@@ -154,7 +154,7 @@ export function BookingForm({ selected, onSelect }: BookingFormProps) {
   );
 }
 
-function Field({ label, id, error, children }: { label: string; id: string; error?: string; children: React.ReactNode }) {
+function Field({ label, id, error, children }: { label: string; id: string; error: string | undefined; children: ReactNode }) {
   return (
     <div>
       <Label htmlFor={id} className="mb-2 block uppercase">{label}</Label>
