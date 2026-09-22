@@ -1,0 +1,8 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { LegalPage } from "@/components/LegalPage";
+import { canonicalUrl } from "@/lib/site-config";
+
+const title = "Política de privacidad | Paola Sanoja";
+const description = "Información sobre el tratamiento de datos de las solicitudes de reserva.";
+export const Route = createFileRoute("/politica-de-privacidad")({ head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }], links: [{ rel: "canonical", href: canonicalUrl("/politica-de-privacidad") }] }), component: Page });
+function Page() { return <LegalPage title="Política de privacidad" introduction="El formulario recoge datos para gestionar solicitudes de reserva. La política completa debe validarse antes de recibir datos reales." sections={[{ title: "Responsable", body: "Responsable: Paola Andrea Sanoja Valbuena\nNIF/NIE: [PENDIENTE]\nDomicilio: [PENDIENTE]\nEmail de privacidad: [PENDIENTE]" }, { title: "Datos tratados", body: "Fecha, nombre y apellidos, email, WhatsApp, opción elegida, respuesta sobre qué quiere mirar y, si se facilita, cómo conoció a Paola." }, { title: "Finalidad y base jurídica", body: "Gestión de la solicitud de reserva. Base jurídica, conservación, destinatarios, transferencias y derechos: [PENDIENTE DE REDACCIÓN Y VALIDACIÓN LEGAL]." }, { title: "Gestión técnica", body: "Las solicitudes se reciben mediante Netlify Forms. La información aplicable sobre encargado del tratamiento y posibles transferencias internacionales debe incorporarse tras validación legal." }]} />; }

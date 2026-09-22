@@ -1,0 +1,8 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { LegalPage } from "@/components/LegalPage";
+import { canonicalUrl } from "@/lib/site-config";
+
+const title = "Condiciones de contratación | Paola Sanoja";
+const description = "Condiciones aplicables a Tu Código Invisible y Tu Código Invisible VIP.";
+export const Route = createFileRoute("/condiciones-de-contratacion")({ head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }], links: [{ rel: "canonical", href: canonicalUrl("/condiciones-de-contratacion") }] }), component: Page });
+function Page() { return <LegalPage title="Condiciones de contratación" introduction="Las condiciones completas deben facilitarse y validarse antes de aceptar pagos o reservas reales." sections={[{ title: "Servicios y precios", body: "Tu Código Invisible: 88 €\nTu Código Invisible VIP: 333 €\nEl pago se realiza mediante Bizum y la reserva queda pendiente de confirmación personal por Paola." }, { title: "Prestación del servicio", body: "Plazos de entrega, agenda, alcance exacto, condiciones del acompañamiento y comunicaciones: [PENDIENTE]." }, { title: "Cancelación y cambios", body: "Política de cancelación, cambios de fecha, ausencias y devoluciones: [PENDIENTE]." }, { title: "Desistimiento", body: "Información sobre el derecho de desistimiento y sus excepciones aplicables a servicios digitales o personalizados: [PENDIENTE DE VALIDACIÓN LEGAL]." }]} />; }
