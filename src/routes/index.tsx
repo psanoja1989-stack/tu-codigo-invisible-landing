@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Menu, X } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
@@ -9,8 +9,8 @@ import heroDesktop from "@/assets/hero-desktop.webp.asset.json";
 import heroMobile from "@/assets/hero-mobile.webp.asset.json";
 import imagineImage from "@/assets/imagina-esto.webp.asset.json";
 import paolaImage from "@/assets/paola-registros.webp.asset.json";
-import logoLight from "@/assets/logo-paola-claro.png.asset.json";
-import logoDark from "@/assets/logo-paola-oscuro.png.asset.json";
+import logoLight from "@/assets/trimmed-logo-paola-claro.png.asset.json";
+import logoDark from "@/assets/trimmed-logo-paola-oscuro.png.asset.json";
 
 const title = "Tu Código Invisible | Paola Sanoja";
 const description = "Una lectura profunda de Registros Akáshicos para comprender patrones, memorias, cargas, dones y dirección, y empezar a elegir distinto.";
@@ -98,14 +98,13 @@ function Index() {
       <main>
         <section id="inicio" className="relative min-h-[860px] overflow-hidden bg-charcoal text-hero-foreground sm:min-h-[760px] lg:min-h-[820px]">
           <picture><source media="(max-width: 639px)" srcSet={heroMobile.url} /><img src={heroDesktop.url} alt="Mujer envuelta en un velo color burdeos" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" /></picture>
-          <div className="absolute inset-0 bg-gradient-to-r from-charcoal/70 via-charcoal/25 to-transparent sm:from-charcoal/55 sm:via-transparent" />
           <div className="relative mx-auto flex min-h-[860px] max-w-7xl items-start px-5 pb-10 pt-28 sm:min-h-[760px] sm:items-center sm:px-8 sm:pt-20 lg:min-h-[820px] lg:px-12">
             <div className="max-w-[42rem] pt-2 sm:pt-0">
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-rose-cream">Lectura profunda de Registros Akáshicos</p>
               <h1 className="mt-5 text-[clamp(3.4rem,9vw,7.5rem)] leading-[0.84]">TU CÓDIGO<br /><em className="font-normal">INVISIBLE</em></h1>
               <p className="mt-7 max-w-xl font-display text-2xl leading-snug sm:text-3xl">Descubre qué sigue decidiendo por ti sin que te des cuenta.</p>
-              <p className="mt-5 max-w-xl text-base leading-relaxed sm:text-lg">Una lectura profunda para entender qué está sosteniendo el miedo, el control y esos patrones que sabes que repites… pero todavía no consigues cambiar.</p>
-              <p className="mt-4 max-w-xl">No para decirte quién eres.<br /><strong>Para que puedas empezar a elegir tú.</strong></p>
+              <p className="mt-5 max-w-60 text-base leading-relaxed sm:max-w-xl sm:text-lg">Una lectura profunda para entender qué está sosteniendo el miedo, el control y esos patrones que sabes que repites… pero todavía no consigues cambiar.</p>
+              <p className="mt-4 max-w-60 sm:max-w-xl">No para decirte quién eres.<br /><strong>Para que puedas empezar a elegir tú.</strong></p>
               <Button asChild variant="light" size="lg" className="mt-7 w-full sm:w-auto"><a href="#codigo">Quiero descubrir mi código</a></Button>
               <p className="mt-4 max-w-xl text-xs leading-relaxed text-dark-muted">Lectura a distancia · mapa de 5 capas · informe personalizado · práctica de integración</p>
             </div>
@@ -138,7 +137,7 @@ function Index() {
 
         <section className="grid bg-charcoal text-hero-foreground lg:grid-cols-[43%_57%]">
           <img src={paolaImage.url} alt="Paola Sanoja sosteniendo sus cartas durante una lectura" loading="lazy" className="h-[70vh] min-h-[580px] w-full object-cover object-center lg:h-full" />
-          <div className="px-5 py-20 sm:px-12 lg:px-[10%] lg:py-28"><Eyebrow light>Paola Sanoja</Eyebrow><h2 className="section-title">NO ES BULLSHIT.<br /><em className="text-rose-cream">LO VIVÍ.</em></h2><div className="mt-10 max-w-2xl space-y-5 text-lg"><p>Durante mucho tiempo también confundí control con seguridad.</p><p>Pensaba demasiado.</p><p>Anticipaba.</p><p>Intentaba poder con todo.</p><p>Me costaba mostrarme vulnerable.</p><p>Y muchas veces esperaba a dejar de sentir miedo para atreverme a vivir.</p><p>Hasta que entendí algo:</p><p className="font-display text-3xl italic text-rose-cream">no necesitaba convertirme en otra mujer.</p><p>Necesitaba ver qué estaba dirigiendo mi vida sin que yo me diera cuenta.</p><p>Hoy una de las cosas que mejor sé hacer es precisamente eso:</p><p>ver lo que tú todavía no estás viendo.</p><p>Unir piezas.</p><p>Ponerle palabras a eso que llevas tiempo sintiendo pero no sabes explicar.</p><p>Y ayudarte a llegar a ese:</p><p className="font-display text-4xl italic text-rose-cream">“Hostia. Esto es lo que me pasa.”</p><p>Después viene la pregunta importante:</p><p className="font-display text-3xl">¿Qué vas a hacer tú ahora con lo que sabes?</p></div></div>
+          <div className="px-5 py-20 sm:px-12 lg:px-[10%] lg:py-28"><Eyebrow light>Paola Sanoja</Eyebrow><h2 className="section-title">No es bullshit.<br /><em className="text-rose-cream">Lo viví.</em></h2><div className="mt-10 max-w-2xl space-y-5 text-lg"><p>Durante mucho tiempo también confundí control con seguridad.</p><p>Pensaba demasiado.</p><p>Anticipaba.</p><p>Intentaba poder con todo.</p><p>Me costaba mostrarme vulnerable.</p><p>Y muchas veces esperaba a dejar de sentir miedo para atreverme a vivir.</p><p>Hasta que entendí algo:</p><p className="font-display text-3xl italic text-rose-cream">no necesitaba convertirme en otra mujer.</p><p>Necesitaba ver qué estaba dirigiendo mi vida sin que yo me diera cuenta.</p><p>Hoy una de las cosas que mejor sé hacer es precisamente eso:</p><p>ver lo que tú todavía no estás viendo.</p><p>Unir piezas.</p><p>Ponerle palabras a eso que llevas tiempo sintiendo pero no sabes explicar.</p><p>Y ayudarte a llegar a ese:</p><p className="font-display text-4xl italic text-rose-cream">“Hostia. Esto es lo que me pasa.”</p><p>Después viene la pregunta importante:</p><p className="font-display text-3xl">¿Qué vas a hacer tú ahora con lo que sabes?</p></div></div>
         </section>
 
         <Section id="codigo"><div className="mx-auto max-w-5xl"><Eyebrow>La lectura</Eyebrow><h2 className="section-title">TU CÓDIGO INVISIBLE</h2><p className="mt-5 max-w-4xl font-display text-2xl italic text-primary sm:text-4xl">UNA LECTURA PARA VER, ENTENDER Y EMPEZAR A ELEGIR DISTINTO.</p><div className="mt-10 max-w-3xl space-y-4 text-lg"><p>Realizo tu lectura de Registros Akáshicos a distancia y profundizo en aquello que está activo en tu momento actual.</p><p>No recibes cuatro frases sueltas.</p><p>Recibes un mapa para comprender qué puede haber detrás de lo que hoy estás viviendo y empezar a moverlo de otra manera.</p></div><h3 className="mt-20 border-b border-taupe/50 pb-5 text-2xl text-primary">QUÉ INCLUYE TU CÓDIGO INVISIBLE</h3><div>{baseIncludes.map(([heading, body], i) => <article key={heading} className="grid gap-3 border-b border-taupe/40 py-7 sm:grid-cols-[4rem_1fr_1.4fr] sm:gap-8"><span className="font-display text-3xl text-dusty-rose">{String(i+1).padStart(2,"0")}</span><h4 className="font-semibold">{heading}</h4><p className="whitespace-pre-line">{body}</p></article>)}</div><div className="mt-14 flex flex-col items-start justify-between gap-8 border-y border-primary py-8 sm:flex-row sm:items-center"><div><p className="text-xs font-semibold uppercase">Tu Código Invisible</p><p className="font-display text-7xl text-primary">88 €</p></div><div className="sm:text-right"><Button size="lg" onClick={() => choose("base")} className="w-full sm:w-auto">Quiero descubrir mi código</Button><p className="mt-3 max-w-md text-xs text-muted-foreground">Lectura a distancia · mapa de 5 capas · informe personalizado · práctica de integración</p></div></div></div></Section>
@@ -155,7 +154,7 @@ function Index() {
   );
 }
 
-function Section({ id, className="", children }: { id?: string; className?: string; children: React.ReactNode }) { return <section id={id} className={`scroll-mt-20 px-5 py-20 sm:px-8 sm:py-28 lg:px-12 lg:py-36 ${className}`}><div className="mx-auto max-w-7xl">{children}</div></section>; }
-function Eyebrow({ children, light=false }: { children: React.ReactNode; light?: boolean }) { return <p className={`mb-5 text-xs font-semibold uppercase tracking-[0.16em] ${light ? "text-rose-cream" : "text-primary"}`}>{children}</p>; }
+function Section({ id, className="", children }: { id?: string; className?: string; children: ReactNode }) { return <section id={id} className={`scroll-mt-20 px-5 py-20 sm:px-8 sm:py-28 lg:px-12 lg:py-36 ${className}`}><div className="mx-auto max-w-7xl">{children}</div></section>; }
+function Eyebrow({ children, light=false }: { children: ReactNode; light?: boolean }) { return <p className={`mb-5 text-xs font-semibold uppercase tracking-[0.16em] ${light ? "text-rose-cream" : "text-primary"}`}>{children}</p>; }
 function ListColumn({ title, items, highlight }: { title: string; items: string[]; highlight?: string }) { return <div><h2 className="text-4xl text-primary sm:text-5xl">{title}</h2><ul className="mt-8 border-t border-taupe/50">{items.map((item)=><li key={item} className="border-b border-taupe/50 py-5 text-lg">{item}</li>)}</ul>{highlight && <p className="mt-8 font-display text-3xl italic text-primary">{highlight}</p>}</div>; }
-function VipItem({ title, children }: { title: string; children: React.ReactNode }) { return <article className="grid gap-4 py-8 sm:grid-cols-[0.8fr_1.2fr] sm:gap-12"><h4 className="font-display text-2xl text-rose-cream">{title}</h4><p>{children}</p></article>; }
+function VipItem({ title, children }: { title: string; children: ReactNode }) { return <article className="grid gap-4 py-8 sm:grid-cols-[0.8fr_1.2fr] sm:gap-12"><h4 className="font-display text-2xl text-rose-cream">{title}</h4><p>{children}</p></article>; }
