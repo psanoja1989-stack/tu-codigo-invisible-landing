@@ -4,6 +4,7 @@
 
 [build.environment]
   NITRO_PRESET = "netlify-static"
+  VITE_NETLIFY_FORMS_ENABLED = "true"
 
 [[redirects]]
   from = "/*"

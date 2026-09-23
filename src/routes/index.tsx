@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Menu, X } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
@@ -9,8 +9,8 @@ import heroDesktop from "@/assets/hero-desktop.webp.asset.json";
 import heroMobile from "@/assets/hero-mobile.webp.asset.json";
 import imagineImage from "@/assets/imagina-esto.webp.asset.json";
 import paolaImage from "@/assets/paola-registros.webp.asset.json";
-import logoLight from "@/assets/logo-paola-claro.png.asset.json";
-import logoDark from "@/assets/logo-paola-oscuro.png.asset.json";
+import logoLight from "@/assets/trimmed-logo-paola-claro.png.asset.json";
+import logoDark from "@/assets/trimmed-logo-paola-oscuro.png.asset.json";
 
 const title = "Tu Código Invisible | Paola Sanoja";
 const description = "Una lectura profunda de Registros Akáshicos para comprender patrones, memorias, cargas, dones y dirección, y empezar a elegir distinto.";
@@ -98,7 +98,6 @@ function Index() {
       <main>
         <section id="inicio" className="relative min-h-[860px] overflow-hidden bg-charcoal text-hero-foreground sm:min-h-[760px] lg:min-h-[820px]">
           <picture><source media="(max-width: 639px)" srcSet={heroMobile.url} /><img src={heroDesktop.url} alt="Mujer envuelta en un velo color burdeos" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" /></picture>
-          <div className="absolute inset-0 bg-gradient-to-r from-charcoal/70 via-charcoal/25 to-transparent sm:from-charcoal/55 sm:via-transparent" />
           <div className="relative mx-auto flex min-h-[860px] max-w-7xl items-start px-5 pb-10 pt-28 sm:min-h-[760px] sm:items-center sm:px-8 sm:pt-20 lg:min-h-[820px] lg:px-12">
             <div className="max-w-[42rem] pt-2 sm:pt-0">
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-rose-cream">Lectura profunda de Registros Akáshicos</p>
@@ -155,7 +154,7 @@ function Index() {
   );
 }
 
-function Section({ id, className="", children }: { id?: string; className?: string; children: React.ReactNode }) { return <section id={id} className={`scroll-mt-20 px-5 py-20 sm:px-8 sm:py-28 lg:px-12 lg:py-36 ${className}`}><div className="mx-auto max-w-7xl">{children}</div></section>; }
-function Eyebrow({ children, light=false }: { children: React.ReactNode; light?: boolean }) { return <p className={`mb-5 text-xs font-semibold uppercase tracking-[0.16em] ${light ? "text-rose-cream" : "text-primary"}`}>{children}</p>; }
+function Section({ id, className="", children }: { id?: string; className?: string; children: ReactNode }) { return <section id={id} className={`scroll-mt-20 px-5 py-20 sm:px-8 sm:py-28 lg:px-12 lg:py-36 ${className}`}><div className="mx-auto max-w-7xl">{children}</div></section>; }
+function Eyebrow({ children, light=false }: { children: ReactNode; light?: boolean }) { return <p className={`mb-5 text-xs font-semibold uppercase tracking-[0.16em] ${light ? "text-rose-cream" : "text-primary"}`}>{children}</p>; }
 function ListColumn({ title, items, highlight }: { title: string; items: string[]; highlight?: string }) { return <div><h2 className="text-4xl text-primary sm:text-5xl">{title}</h2><ul className="mt-8 border-t border-taupe/50">{items.map((item)=><li key={item} className="border-b border-taupe/50 py-5 text-lg">{item}</li>)}</ul>{highlight && <p className="mt-8 font-display text-3xl italic text-primary">{highlight}</p>}</div>; }
-function VipItem({ title, children }: { title: string; children: React.ReactNode }) { return <article className="grid gap-4 py-8 sm:grid-cols-[0.8fr_1.2fr] sm:gap-12"><h4 className="font-display text-2xl text-rose-cream">{title}</h4><p>{children}</p></article>; }
+function VipItem({ title, children }: { title: string; children: ReactNode }) { return <article className="grid gap-4 py-8 sm:grid-cols-[0.8fr_1.2fr] sm:gap-12"><h4 className="font-display text-2xl text-rose-cream">{title}</h4><p>{children}</p></article>; }

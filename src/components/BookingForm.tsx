@@ -44,9 +44,8 @@ export function BookingForm({ selected, onSelect }: BookingFormProps) {
 
     event.preventDefault();
     setStatus("sending");
-    const host = window.location.hostname;
-    const isNetlifyHost = host.endsWith(".netlify.app") || document.documentElement.dataset["netlify"] === "true";
-    if (!isNetlifyHost) {
+    const netlifyFormsEnabled = import.meta.env["VITE_NETLIFY_FORMS_ENABLED"] === "true";
+    if (!netlifyFormsEnabled) {
       setStatus("error");
       return;
     }
@@ -54,10 +53,12 @@ export function BookingForm({ selected, onSelect }: BookingFormProps) {
     try {
       const formData = new FormData(form);
       formData.set("fecha", new Date().toISOString());
+      const encoded = new URLSearchParams();
+      formData.forEach((value, key) => encoded.append(key, String(value)));
       const response = await fetch("/", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(formData as unknown as Record<string, string>).toString(),
+        body: encoded.toString(),
       });
       if (!response.ok) throw new Error("Netlify rechazó el envío");
       setStatus("success");
