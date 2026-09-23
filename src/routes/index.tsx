@@ -103,8 +103,8 @@ function Index() {
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-rose-cream">Lectura profunda de Registros Akáshicos</p>
               <h1 className="mt-5 text-[clamp(3.4rem,9vw,7.5rem)] leading-[0.84]">TU CÓDIGO<br /><em className="font-normal">INVISIBLE</em></h1>
               <p className="mt-7 max-w-xl font-display text-2xl leading-snug sm:text-3xl">Descubre qué sigue decidiendo por ti sin que te des cuenta.</p>
-              <p className="mt-5 max-w-xl text-base leading-relaxed sm:text-lg">Una lectura profunda para entender qué está sosteniendo el miedo, el control y esos patrones que sabes que repites… pero todavía no consigues cambiar.</p>
-              <p className="mt-4 max-w-xl">No para decirte quién eres.<br /><strong>Para que puedas empezar a elegir tú.</strong></p>
+              <p className="mt-5 max-w-60 text-base leading-relaxed sm:max-w-xl sm:text-lg">Una lectura profunda para entender qué está sosteniendo el miedo, el control y esos patrones que sabes que repites… pero todavía no consigues cambiar.</p>
+              <p className="mt-4 max-w-60 sm:max-w-xl">No para decirte quién eres.<br /><strong>Para que puedas empezar a elegir tú.</strong></p>
               <Button asChild variant="light" size="lg" className="mt-7 w-full sm:w-auto"><a href="#codigo">Quiero descubrir mi código</a></Button>
               <p className="mt-4 max-w-xl text-xs leading-relaxed text-dark-muted">Lectura a distancia · mapa de 5 capas · informe personalizado · práctica de integración</p>
             </div>
