@@ -135,7 +135,7 @@ const experienceSteps = [
   ],
   [
     "03",
-    "RECIBES TU MAPA",
+    "RECIBES TU CÓDIGO",
     "Recibes tu informe personalizado, tu práctica de integración, tus preguntas de reflexión y tu mensaje de oráculo para que puedas empezar a hacer algo con lo que ahora ves.",
   ],
 ] as const;
