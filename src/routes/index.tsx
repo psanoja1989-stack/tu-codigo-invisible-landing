@@ -193,12 +193,6 @@ function Index() {
             >
               VIP
             </a>
-            <a
-              href="#reservar"
-              className="text-xs font-semibold uppercase tracking-[0.1em] hover:text-dusty-rose"
-            >
-              Reservar
-            </a>
             <Button asChild variant={scrolled ? "default" : "onDark"}>
               <a href="#reservar">Reservar</a>
             </Button>
@@ -280,10 +274,6 @@ function Index() {
               <Button asChild variant="light" size="lg" className="mt-7 w-full sm:w-auto">
                 <a href="#codigo">Quiero descubrir mi código</a>
               </Button>
-              <p className="mt-4 max-w-xl text-xs leading-relaxed text-dark-muted">
-                Lectura a distancia · mapa de 5 capas · informe personalizado · práctica de
-                integración
-              </p>
             </div>
           </div>
         </section>
@@ -295,7 +285,7 @@ function Index() {
                 <h2 className="section-title">HAY UNA VIDA QUE QUIERES.</h2>
                 <div className="mt-6 space-y-4 text-lg sm:text-xl">
                   <p>Quizá incluso sabes bastante bien cómo te gustaría sentirte.</p>
-                  <p className="font-display text-[1.75rem] italic leading-[1.2] text-primary sm:text-[2rem]">
+                  <p className="font-display text-[1.5rem] italic leading-[1.25] text-primary sm:text-[1.75rem]">
                     Más libre.
                     <br />
                     Más tranquila.
@@ -321,7 +311,7 @@ function Index() {
                 </p>
               </div>
             </div>
-            <blockquote className="mt-12 max-w-3xl border-l border-primary pl-6 font-display text-[1.625rem] leading-[1.2] text-primary text-pretty sm:text-[2rem] lg:mt-16">
+            <blockquote className="mt-12 max-w-3xl font-display text-[1.625rem] leading-[1.2] text-primary text-pretty sm:text-[2rem] lg:mt-16">
               El problema no es que no sepas lo que quieres.
               <br />
               <em className="mt-2 block text-[1.375rem] leading-[1.25] sm:text-[1.625rem]">
@@ -344,22 +334,17 @@ function Index() {
                   estar influyendo en tu vida hoy.
                 </p>
                 <p>Parte de ese código puede haberse formado en esta vida:</p>
-                <p className="font-display text-[1.375rem] leading-[1.45] sm:text-2xl">
-                  No equivocarte.
-                  <br />
-                  No necesitar demasiado.
-                  <br />
-                  No decepcionar.
-                  <br />
-                  No bajar la guardia.
-                  <br />
-                  Tenerlo todo controlado.
-                  <br />
-                  Poder sola.
-                </p>
+                <ul className="space-y-1 border-l border-rose-cream/40 pl-5 font-display text-[1.25rem] italic leading-[1.5] sm:text-[1.375rem]">
+                  <li>No equivocarte.</li>
+                  <li>No necesitar demasiado.</li>
+                  <li>No decepcionar.</li>
+                  <li>No bajar la guardia.</li>
+                  <li>Tenerlo todo controlado.</li>
+                  <li>Poder sola.</li>
+                </ul>
                 <p>Con el tiempo, esas reglas dejan de parecer reglas.</p>
                 <p>Empiezan a parecer:</p>
-                <p className="font-display text-[1.75rem] italic leading-tight text-rose-cream sm:text-[2rem]">
+                <p className="font-display text-[1.5rem] italic leading-tight text-rose-cream sm:text-[1.625rem]">
                   “Yo soy así.”
                 </p>
               </div>
@@ -452,10 +437,10 @@ function Index() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-8 font-display text-[1.5rem] italic text-primary sm:text-[1.875rem]">
+              <p className="mt-8 font-display text-[1.25rem] leading-snug text-primary sm:text-[1.375rem]">
                 Una vida que se parezca más a ti.
               </p>
-              <blockquote className="mt-8 border-l border-primary pl-6 font-display text-[1.375rem] leading-snug sm:text-[1.625rem]">
+              <blockquote className="mt-6 font-display text-[1.5rem] leading-snug sm:text-[1.75rem]">
                 No porque el miedo haya desaparecido.
                 <br />
                 Sino porque ahora puedes ver qué estaba decidiendo por ti…
@@ -524,29 +509,47 @@ function Index() {
                 <br />
                 <em className="text-rose-cream">Lo viví.</em>
               </h2>
-              <div className="mt-8 space-y-4 text-lg leading-relaxed">
+              <div className="mt-8 space-y-5 text-lg leading-relaxed">
                 <p>Durante mucho tiempo también confundí control con seguridad.</p>
-                <p>Pensaba demasiado.</p>
-                <p>Anticipaba.</p>
-                <p>Intentaba poder con todo.</p>
-                <p>Me costaba mostrarme vulnerable.</p>
-                <p>Y muchas veces esperaba a dejar de sentir miedo para atreverme a vivir.</p>
-                <p>Hasta que entendí algo:</p>
-                <p className="py-1 font-display text-[1.5rem] italic leading-snug text-rose-cream sm:text-[1.75rem]">
-                  no necesitaba convertirme en otra mujer.
+                <p>
+                  Pensaba demasiado.
+                  <br />
+                  Anticipaba.
+                  <br />
+                  Intentaba poder con todo.
+                  <br />
+                  Me costaba mostrarme vulnerable.
+                  <br />Y muchas veces esperaba a dejar de sentir miedo para atreverme a vivir.
+                </p>
+                <p>
+                  Hasta que entendí algo:
+                  <br />
+                  <em className="font-display text-[1.25rem] text-rose-cream sm:text-[1.375rem]">
+                    no necesitaba convertirme en otra mujer.
+                  </em>
                 </p>
                 <p>Necesitaba ver qué estaba dirigiendo mi vida sin que yo me diera cuenta.</p>
-                <p>Hoy una de las cosas que mejor sé hacer es precisamente eso:</p>
-                <p>ver lo que tú todavía no estás viendo.</p>
-                <p>Unir piezas.</p>
-                <p>Ponerle palabras a eso que llevas tiempo sintiendo pero no sabes explicar.</p>
-                <p>Y ayudarte a llegar a ese:</p>
-                <p className="py-1 font-display text-[1.5rem] italic leading-snug text-rose-cream sm:text-[1.875rem]">
-                  “Hostia. Esto es lo que me pasa.”
+                <p>
+                  Hoy una de las cosas que mejor sé hacer es precisamente eso:
+                  <br />
+                  ver lo que tú todavía no estás viendo.
+                  <br />
+                  Unir piezas.
+                  <br />
+                  Ponerle palabras a eso que llevas tiempo sintiendo pero no sabes explicar.
                 </p>
-                <p>Después viene la pregunta importante:</p>
-                <p className="pt-1 font-display text-[1.5rem] italic leading-snug sm:text-[1.75rem]">
-                  ¿Qué vas a hacer tú ahora con lo que sabes?
+                <div>
+                  <p>Y ayudarte a llegar a ese:</p>
+                  <p className="mt-2 font-display text-[1.625rem] italic leading-snug text-rose-cream sm:text-[1.875rem]">
+                    “Hostia. Esto es lo que me pasa.”
+                  </p>
+                </div>
+                <p>
+                  Después viene la pregunta importante:
+                  <br />
+                  <span className="font-display text-[1.25rem] sm:text-[1.375rem]">
+                    ¿Qué vas a hacer tú ahora con lo que sabes?
+                  </span>
                 </p>
               </div>
             </div>
@@ -620,7 +623,7 @@ function Index() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-7 font-display text-[1.375rem] italic leading-snug text-primary sm:text-2xl">
+              <p className="mt-7 font-display text-xl leading-snug text-primary sm:text-[1.375rem]">
                 Tu Código Invisible no termina cuando recibes el informe.
               </p>
               <p className="mt-1">
@@ -641,10 +644,6 @@ function Index() {
                 <Button size="lg" onClick={() => choose("base")} className="w-full sm:w-auto">
                   Quiero descubrir mi código
                 </Button>
-                <p className="mt-3 max-w-md text-xs text-muted-foreground">
-                  Lectura a distancia · mapa de 5 capas · informe personalizado · práctica de
-                  integración
-                </p>
               </div>
             </div>
           </div>
@@ -652,7 +651,7 @@ function Index() {
 
         <Section id="vip" className="bg-burgundy text-hero-foreground">
           <div className={narrow}>
-            <p className="font-display text-[1.375rem] italic leading-snug text-rose-cream sm:text-[1.75rem]">
+            <p className="font-display text-lg italic leading-snug text-rose-cream sm:text-xl">
               SI QUIERES LLEVAR LO QUE VES A TU VIDA REAL
             </p>
             <h2 className="section-title mt-3">TU CÓDIGO INVISIBLE VIP</h2>
@@ -666,7 +665,7 @@ function Index() {
               <p className="pt-1 font-display text-[1.625rem] italic leading-snug text-rose-cream sm:text-[2rem]">
                 Ahí es donde entra el VIP.
               </p>
-              <p className="border-l border-rose-cream/50 pl-5 text-base leading-relaxed sm:text-lg">
+              <p>
                 La lectura te ayuda a verlo.
                 <br />
                 Aquí te acompaño mientras empiezas a vivirlo.
@@ -679,9 +678,7 @@ function Index() {
             </div>
 
             <h3 className="mt-14 text-xl sm:text-2xl">INCLUYE TODO LO DE TU CÓDIGO INVISIBLE</h3>
-            <p className="mt-2 font-display text-[1.5rem] italic text-rose-cream sm:text-[1.75rem]">
-              Y además:
-            </p>
+            <p className="mt-1 text-lg text-rose-cream">Y además:</p>
             <EditorialAccordion
               idPrefix="vip"
               dark
@@ -801,9 +798,6 @@ function Index() {
                 >
                   Quiero el acompañamiento VIP
                 </Button>
-                <p className="mt-3 max-w-md text-xs text-dark-muted">
-                  Tu Código Invisible + 21 días para ver, elegir y sostener diferente
-                </p>
               </div>
             </div>
           </div>
@@ -833,12 +827,10 @@ function Index() {
 
             <div className="mt-10">
               <h3 className="text-xl text-primary sm:text-2xl">RESERVAR ES ASÍ DE SIMPLE</h3>
-              <ol className="mt-5 grid gap-x-8 gap-y-4 sm:grid-cols-2">
+              <ol className="mt-5 max-w-2xl space-y-3">
                 {bookingSteps.map(([number, body]) => (
                   <li key={number} className="flex gap-3 text-base leading-relaxed">
-                    <span className="mt-[0.3rem] shrink-0 text-xs font-semibold text-dusty-rose">
-                      {number}
-                    </span>
+                    <Sparkle />
                     <span>{body}</span>
                   </li>
                 ))}
@@ -973,9 +965,7 @@ function ListColumn({
         ))}
       </ul>
       {highlight && (
-        <p className="mt-7 font-display text-[1.375rem] italic leading-snug text-primary sm:text-[1.625rem]">
-          {highlight}
-        </p>
+        <p className="mt-7 text-base font-semibold text-primary sm:text-lg">{highlight}</p>
       )}
     </div>
   );
