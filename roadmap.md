@@ -5,3 +5,7 @@
 - [x] Implementar el formulario Netlify y la confirmación Bizum/WhatsApp.
 - [x] Añadir páginas legales y configuración de despliegue.
 - [x] Verificar escritorio, tablet, móvil, accesibilidad y flujo de reserva.
+- [ ] Refinar jerarquía tipográfica, botones, precios, cápsulas, cinco capas y beneficios VIP sin rediseñar la landing.
+- [ ] Añadir los recorridos “La experiencia”, “Lo que te llevas” y “Reservar es así de simple”.
+- [ ] Sustituir únicamente el copy indicado del WhatsApp VIP y añadir su frase puente.
+- [ ] Verificar de nuevo escritorio, tablet y móvil, incluyendo acordeones, reserva y ausencia de overflow.
