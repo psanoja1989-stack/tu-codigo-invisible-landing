@@ -1,5 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import logoDark from "@/assets/trimmed-logo-paola-oscuro.png.asset.json";
+import { images } from "@/lib/images";
+
+const { logoDark } = images;
 
 type LegalSection = { title: string; body: string };
 

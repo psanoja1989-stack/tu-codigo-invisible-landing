@@ -11,12 +11,9 @@ import { Button } from "@/components/ui/button";
 import { BookingForm } from "@/components/BookingForm";
 import { cn } from "@/lib/utils";
 import { canonicalUrl, siteConfig, whatsappUrl, type ProductKey } from "@/lib/site-config";
-import heroDesktop from "@/assets/hero-desktop.webp.asset.json";
-import heroMobile from "@/assets/hero-mobile.webp.asset.json";
-import imagineImage from "@/assets/imagina-esto.webp.asset.json";
-import paolaImage from "@/assets/paola-registros.webp.asset.json";
-import logoLight from "@/assets/trimmed-logo-paola-claro.png.asset.json";
-import logoDark from "@/assets/trimmed-logo-paola-oscuro.png.asset.json";
+import { images } from "@/lib/images";
+
+const { heroDesktop, heroMobile, imagineImage, paolaImage, logoLight, logoDark } = images;
 
 const title = "Tu Código Invisible | Paola Sanoja";
 const description =
