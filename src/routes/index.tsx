@@ -306,14 +306,14 @@ function Index() {
               </div>
               <div className="lg:pt-2">
                 <p>Pero entre quererla y vivirla aparecen cosas como:</p>
-                <div className="mt-5 space-y-1 font-display text-[1.375rem] italic leading-[1.3] text-primary sm:text-[1.75rem]">
-                  <p>“¿Y si sale mal?”</p>
-                  <p className="ml-[8%]">“Mejor espero un poco.”</p>
-                  <p>“Yo puedo sola.”</p>
-                  <p className="ml-[12%]">“Necesito tenerlo claro antes.”</p>
-                  <p>“Primero termino esto.”</p>
-                  <p className="ml-[6%]">“Ahora no es el momento.”</p>
-                </div>
+                <ul className="mt-5 space-y-1 border-l border-primary/50 pl-5 font-display text-[1.25rem] italic leading-[1.5] text-primary sm:text-[1.375rem]">
+                  <li>“¿Y si sale mal?”</li>
+                  <li>“Mejor espero un poco.”</li>
+                  <li>“Yo puedo sola.”</li>
+                  <li>“Necesito tenerlo claro antes.”</li>
+                  <li>“Primero termino esto.”</li>
+                  <li>“Ahora no es el momento.”</li>
+                </ul>
                 <p className="mt-6">Y mientras tú crees que estás decidiendo…</p>
                 <p className="mt-2 text-lg sm:text-xl">
                   el miedo, el control, lo aprendido y la necesidad de sentirte segura siguen
