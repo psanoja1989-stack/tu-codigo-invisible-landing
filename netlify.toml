@@ -1,9 +1,9 @@
 [build]
   command = "npm run build"
-  publish = "dist"
+  publish = "dist/client"
 
 [build.environment]
-  NITRO_PRESET = "netlify-static"
+  NODE_VERSION = "22"
   VITE_NETLIFY_FORMS_ENABLED = "true"
 
 [[redirects]]

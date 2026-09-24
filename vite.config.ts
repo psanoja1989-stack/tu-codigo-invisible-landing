@@ -6,11 +6,19 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// Inside Lovable the build keeps using Nitro (Lovable forces its own hosting preset).
+// Everywhere else (Netlify, local) Nitro is skipped: TanStack Start prerenders every
+// page to static HTML in dist/client, which is what Netlify publishes.
+const isLovableSandbox =
+  process.env["LOVABLE_SANDBOX"] === "1" || !!process.env["DEV_SERVER__PROJECT_PATH"];
+
 export default defineConfig({
-  nitro: {
-    preset: "netlify-static",
-    output: { dir: "dist", publicDir: "dist" },
-  },
+  nitro: isLovableSandbox
+    ? {
+        preset: "netlify-static",
+        output: { dir: "dist", publicDir: "dist" },
+      }
+    : false,
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
