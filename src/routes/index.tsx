@@ -547,9 +547,9 @@ function Index() {
                 <p>
                   Después viene la pregunta importante:
                   <br />
-                  <span className="font-display text-[1.25rem] sm:text-[1.375rem]">
+                  <em className="font-display text-[1.375rem] sm:text-[1.5rem]">
                     ¿Qué vas a hacer tú ahora con lo que sabes?
-                  </span>
+                  </em>
                 </p>
               </div>
             </div>
@@ -965,7 +965,9 @@ function ListColumn({
         ))}
       </ul>
       {highlight && (
-        <p className="mt-7 text-base font-semibold text-primary sm:text-lg">{highlight}</p>
+        <p className="mt-7 font-display text-[1.25rem] italic leading-snug text-primary sm:text-[1.375rem]">
+          {highlight}
+        </p>
       )}
     </div>
   );
