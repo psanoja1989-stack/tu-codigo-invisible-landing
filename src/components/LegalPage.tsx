@@ -27,10 +27,6 @@ export function LegalPage({ title, introduction, sections }: { title: string; in
               </section>
             ))}
           </div>
-          <aside className="mt-10 border-l-2 border-primary bg-rose-cream p-5">
-            <p className="font-semibold">Documento pendiente de completar</p>
-            <p className="mt-2 text-sm">Esta página identifica de forma transparente la información legal que Paola debe facilitar antes de aceptar reservas reales.</p>
-          </aside>
         </article>
       </main>
     </div>

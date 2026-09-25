@@ -3,21 +3,26 @@ export const siteConfig = {
   legalName: "Paola Andrea Sanoja Valbuena",
   bizumDisplay: "+34 696 568 158",
   whatsappNumber: "34696568158",
-  email: "",
-  instagramUrl: "",
+  email: "soypaolasanoja@gmail.com",
+  instagramUrl: "https://www.instagram.com/soypaolasanoja/",
+  // Datos legales obligatorios (LSSI). Se muestran en las páginas legales cuando están rellenos.
+  nif: "",
+  address: "",
   canonicalBaseUrl: import.meta.env["VITE_SITE_URL"]?.replace(/\/$/, "") ?? "",
   products: {
     base: {
       value: "Tu Código Invisible — 88 €",
       name: "Tu Código Invisible",
       price: "88 €",
-      message: "Hola Paola, acabo de reservar Tu Código Invisible. Te envío mi comprobante por aquí 🤍",
+      message:
+        "Hola Paola, acabo de reservar Tu Código Invisible. Te envío mi comprobante por aquí 🤍",
     },
     vip: {
       value: "Tu Código Invisible VIP — 333 €",
       name: "Tu Código Invisible VIP",
       price: "333 €",
-      message: "Hola Paola, acabo de reservar Tu Código Invisible VIP. Te envío mi comprobante por aquí 🤍",
+      message:
+        "Hola Paola, acabo de reservar Tu Código Invisible VIP. Te envío mi comprobante por aquí 🤍",
     },
   },
 } as const;
@@ -31,4 +36,15 @@ export function whatsappUrl(product: ProductKey) {
 
 export function canonicalUrl(pathname: string) {
   return siteConfig.canonicalBaseUrl ? `${siteConfig.canonicalBaseUrl}${pathname}` : pathname;
+}
+
+export function legalIdentity() {
+  return [
+    `Titular: ${siteConfig.legalName}`,
+    siteConfig.nif && `NIF/NIE: ${siteConfig.nif}`,
+    siteConfig.address && `Domicilio: ${siteConfig.address}`,
+    `Email: ${siteConfig.email}`,
+  ]
+    .filter(Boolean)
+    .join("\n");
 }
