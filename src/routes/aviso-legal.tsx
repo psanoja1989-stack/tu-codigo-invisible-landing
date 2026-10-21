@@ -27,7 +27,7 @@ function Page() {
         { title: "Titular del sitio", body: legalIdentity() },
         {
           title: "Actividad",
-          body: "Lecturas de Registros Akáshicos a distancia y acompañamiento de autoconocimiento. Son servicios de desarrollo personal: no sustituyen el diagnóstico ni el tratamiento médico, psicológico o psiquiátrico, ni el asesoramiento legal o financiero.",
+          body: "Lecturas personalizadas de Registros Akáshicos a distancia y encuentros de integración para el autoconocimiento. Son servicios de desarrollo personal: no sustituyen el diagnóstico ni el tratamiento médico, psicológico o psiquiátrico, ni el asesoramiento legal o financiero.",
         },
         {
           title: "Condiciones de uso",

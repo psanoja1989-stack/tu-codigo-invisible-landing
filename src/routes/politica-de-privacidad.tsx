@@ -27,11 +27,11 @@ function Page() {
         { title: "Responsable del tratamiento", body: legalIdentity() },
         {
           title: "Qué datos recojo",
-          body: "Nombre y apellidos, email, número de WhatsApp, la opción que eliges, lo que quieres entender o mirar en este momento y, si lo indicas, cómo me conociste. Después, por WhatsApp, te pediré tu fecha de nacimiento para preparar la lectura.",
+          body: "Nombre y apellidos, email, número de WhatsApp, la modalidad reservada, lo que quieres entender o mirar en este momento y, si lo indicas, cómo me conociste. Después, por WhatsApp, te pediré tu fecha de nacimiento para preparar la lectura.",
         },
         {
           title: "Para qué los uso",
-          body: "Para gestionar tu solicitud de reserva, confirmar el pago, preparar y realizar tu lectura o acompañamiento y comunicarme contigo sobre el servicio. No uso tus datos para enviarte publicidad ni los cedo a terceros con fines comerciales.",
+          body: "Para gestionar tu solicitud de reserva, confirmar el pago, organizar la conversación previa y la videollamada de integración, preparar y realizar tu lectura y comunicarme contigo sobre el servicio. No uso tus datos para enviarte publicidad ni los cedo a terceros con fines comerciales.",
         },
         {
           title: "Base legal",
@@ -43,7 +43,7 @@ function Page() {
         },
         {
           title: "Quién más puede acceder",
-          body: "Netlify, Inc., proveedor que aloja la web y recibe el formulario, actúa como encargado del tratamiento. Sus servidores pueden estar en Estados Unidos; las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. y en cláusulas contractuales tipo. Cuando me escribes por WhatsApp, esa conversación se rige también por la política de privacidad de WhatsApp (Meta). La web carga las tipografías desde Google Fonts, lo que implica que Google recibe tu dirección IP.",
+          body: "Netlify, Inc., proveedor que aloja la web y recibe el formulario, actúa como encargado del tratamiento. Sus servidores pueden estar en Estados Unidos; las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. y en cláusulas contractuales tipo. Cuando me escribes por WhatsApp, esa conversación se rige también por la política de privacidad de WhatsApp (Meta). Para la videollamada de integración usaremos la plataforma que acordemos, que tratará los datos necesarios para la llamada según su propia política.",
         },
         {
           title: "Tus derechos",

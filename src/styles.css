@@ -1,4 +1,8 @@
 @import "tailwindcss" source(none);
+@import "@fontsource/instrument-serif/400.css";
+@import "@fontsource/instrument-serif/400-italic.css";
+@import "@fontsource/josefin-sans/400.css";
+@import "@fontsource/josefin-sans/600.css";
 @source "../src";
 @import "tw-animate-css";
 
@@ -19,8 +23,8 @@
  */
 
 @theme inline {
-  --font-sans: "Raleway", sans-serif;
-  --font-display: "Playfair Display", serif;
+  --font-sans: "Josefin Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Instrument Serif", Georgia, serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -68,36 +72,47 @@
   --color-rose-cream: var(--rose-cream);
   --color-hero-foreground: var(--hero-foreground);
   --color-dark-muted: var(--dark-muted);
+  --color-ivory: var(--ivory);
+  --color-blush: var(--blush);
+  --color-ink: var(--ink);
+  --color-lavender: var(--lavender);
 }
 
 :root {
+  /* Paleta oficial Soy Paola Sanoja:
+     burgundy #4B0110 · ivory #FAF5EE · blush #EACAC5 · ink #171717 · taupe #AE9E8A · lavender #BEABD2 */
   --radius: 0.25rem;
-  --background: oklch(0.965 0.015 40);
-  --foreground: oklch(0.298 0.005 70);
-  --card: oklch(0.985 0.008 40);
-  --card-foreground: oklch(0.298 0.005 70);
-  --popover: oklch(0.985 0.008 40);
-  --popover-foreground: oklch(0.298 0.005 70);
-  --primary: oklch(0.365 0.13 20);
-  --primary-foreground: oklch(0.965 0.015 40);
-  --secondary: oklch(0.68 0.055 55);
-  --secondary-foreground: oklch(0.298 0.005 70);
-  --muted: oklch(0.91 0.035 30);
-  --muted-foreground: oklch(0.46 0.018 50);
-  --accent: oklch(0.66 0.075 20);
-  --accent-foreground: oklch(0.985 0.008 40);
+  --burgundy: oklch(0.263 0.104 18.1);
+  --ivory: oklch(0.972 0.011 76.6);
+  --blush: oklch(0.865 0.037 28.4);
+  --ink: oklch(0.205 0 89.9);
+  --taupe: oklch(0.708 0.034 73.4);
+  --lavender: oklch(0.77 0.058 307.1);
+  --background: var(--ivory);
+  --foreground: var(--ink);
+  --card: oklch(0.992 0.006 75.4);
+  --card-foreground: var(--ink);
+  --popover: oklch(0.992 0.006 75.4);
+  --popover-foreground: var(--ink);
+  --primary: var(--burgundy);
+  --primary-foreground: var(--ivory);
+  --secondary: var(--taupe);
+  --secondary-foreground: var(--ink);
+  --muted: var(--blush);
+  --muted-foreground: oklch(0.456 0.017 64);
+  --accent: var(--blush);
+  --accent-foreground: var(--ink);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.68 0.055 55 / 45%);
-  --input: oklch(0.68 0.055 55 / 65%);
-  --ring: oklch(0.365 0.13 20);
-  --burgundy: oklch(0.365 0.13 20);
-  --dusty-rose: oklch(0.66 0.075 20);
-  --charcoal: oklch(0.298 0.005 70);
-  --taupe: oklch(0.68 0.055 55);
-  --rose-cream: oklch(0.87 0.045 25);
-  --hero-foreground: oklch(0.965 0.015 40);
-  --dark-muted: oklch(0.84 0.025 40);
+  --border: oklch(0.708 0.034 73.4 / 45%);
+  --input: oklch(0.708 0.034 73.4 / 70%);
+  --ring: var(--burgundy);
+  /* Alias usados por componentes existentes */
+  --dusty-rose: var(--taupe);
+  --charcoal: var(--ink);
+  --rose-cream: var(--blush);
+  --hero-foreground: var(--ivory);
+  --dark-muted: oklch(0.852 0.018 59.4);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -157,16 +172,16 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
-    font-size: 1rem;
-    line-height: 1.75;
+    font-size: 1.0625rem;
+    line-height: 1.7;
     letter-spacing: 0;
     margin: 0;
     overflow-x: hidden;
   }
 
   html { scroll-behavior: smooth; }
-  h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.1; letter-spacing: 0; overflow-wrap: normal; hyphens: manual; }
-  ::selection { background: var(--color-rose-cream); color: var(--color-charcoal); }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.05; letter-spacing: 0; overflow-wrap: normal; hyphens: manual; }
+  ::selection { background: var(--color-blush); color: var(--color-burgundy); }
   :focus-visible { outline: 2px solid var(--color-ring); outline-offset: 4px; }
 }
 
@@ -177,16 +192,24 @@
 
 @utility section-title {
   font-family: var(--font-display);
-  font-size: 1.875rem;
-  line-height: 1.1;
-  letter-spacing: 0.005em;
+  font-size: 2.375rem;
+  line-height: 1;
+  letter-spacing: 0;
   text-wrap: balance;
 
   @media (min-width: 640px) {
-    font-size: 2.25rem;
+    font-size: 3rem;
   }
 
   @media (min-width: 1024px) {
-    font-size: 2.625rem;
+    font-size: 3.5rem;
   }
+}
+
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }

@@ -17,14 +17,9 @@ export const siteConfig = {
       message:
         "Hola Paola, acabo de reservar Tu Código Invisible. Te envío mi comprobante por aquí 🤍",
     },
-    vip: {
-      value: "Tu Código Invisible VIP — 333 €",
-      name: "Tu Código Invisible VIP",
-      price: "333 €",
-      message:
-        "Hola Paola, acabo de reservar Tu Código Invisible VIP. Te envío mi comprobante por aquí 🤍",
-    },
   },
+  contactMessage:
+    "Hola, Paola. He visto Tu Código Invisible y me gustaría recibir información para reservar mi experiencia",
 } as const;
 
 export type ProductKey = keyof typeof siteConfig.products;
@@ -32,6 +27,10 @@ export type ProductKey = keyof typeof siteConfig.products;
 export function whatsappUrl(product: ProductKey) {
   const message = siteConfig.products[product].message;
   return `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(message)}`;
+}
+
+export function whatsappContactUrl() {
+  return `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(siteConfig.contactMessage)}`;
 }
 
 export function canonicalUrl(pathname: string) {

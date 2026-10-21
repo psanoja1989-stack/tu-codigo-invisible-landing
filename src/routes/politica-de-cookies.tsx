@@ -30,7 +30,7 @@ function Page() {
         },
         {
           title: "Servicios de terceros",
-          body: "La web se aloja en Netlify y carga las tipografías desde Google Fonts. Estos servicios pueden procesar datos técnicos como tu dirección IP para mostrarte la página, pero no instalan cookies de seguimiento a través de esta web.",
+          body: "La web se aloja en Netlify, que puede procesar datos técnicos como tu dirección IP para mostrarte la página, pero no instala cookies de seguimiento a través de esta web. Las tipografías se sirven desde la propia web, sin recurrir a servicios externos.",
         },
         {
           title: "Cambios",
