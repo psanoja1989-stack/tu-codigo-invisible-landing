@@ -396,15 +396,15 @@ function Index() {
                   más.
                 </p>
               </div>
-              <aside className="self-start rounded-[1.75rem] bg-gradient-to-br from-burgundy to-ink p-7 text-ivory sm:p-9 lg:mt-24">
+              <aside className="self-start rounded-[1.75rem] bg-periwinkle p-7 text-white sm:p-9 lg:mt-24">
                 <h2 className="font-display text-[2rem] leading-none sm:text-[2.375rem]">
                   NO ES PARA TI SI...
                 </h2>
-                <p className="mt-5 text-base leading-relaxed text-ivory/90 sm:text-lg">
+                <p className="mt-5 text-base leading-relaxed text-white sm:text-lg">
                   Esperas que alguien prediga tu futuro, te diga qué decisiones tomar o tenga todas
                   las respuestas por ti.
                 </p>
-                <p className="hand mt-5 text-[2rem] text-gold">
+                <p className="hand mt-5 text-[2rem] text-blush">
                   Bastantes voces hay ya opinando sobre tu vida.
                 </p>
               </aside>
@@ -498,11 +498,11 @@ function Index() {
         </Section>
 
         {/* 8 · OFERTA */}
-        <Section id="oferta" className="bg-gradient-to-b from-burgundy to-ink text-ivory">
+        <Section id="oferta" className="bg-periwinkle text-white">
           <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[1fr_1.1fr] lg:items-center lg:gap-16">
             <div>
               <h2 className="section-title">¿Y SI TE ATREVES A DESCUBRIR TU CÓDIGO?</h2>
-              <div className="mt-7 space-y-3 text-lg leading-relaxed text-ivory/90">
+              <div className="mt-7 space-y-3 text-lg leading-relaxed text-white">
                 <p>No necesitas esperar a que todo vaya mal para hacer algo por ti.</p>
                 <p>Ni tener todas las respuestas antes de empezar a hacerte otras preguntas.</p>
               </div>
