@@ -144,7 +144,7 @@ function Index() {
   return (
     <div className="bg-background text-foreground">
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${solid ? "border-b border-lavender/60 bg-white/95 text-plum backdrop-blur-sm" : "text-ivory"}`}
+        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${solid ? "border-b border-lavender/60 bg-white/95 text-plum backdrop-blur-sm" : "text-plum"}`}
       >
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
           <a
@@ -152,11 +152,7 @@ function Index() {
             aria-label="Paola Sanoja, inicio"
             className="relative z-10 block h-14 w-28"
           >
-            <img
-              src={(solid ? logoDark : logoLight).url}
-              alt="Paola Sanoja"
-              className="h-full w-full object-contain"
-            />
+            <img src={logoDark.url} alt="Paola Sanoja" className="h-full w-full object-contain" />
           </a>
           <nav aria-label="Navegación principal" className="hidden items-center gap-8 md:flex">
             {navLinks.map(([label, href]) => (
@@ -164,12 +160,12 @@ function Index() {
                 {label}
               </a>
             ))}
-            <Button asChild variant={scrolled ? "plum" : "onDark"}>
+            <Button asChild variant="plum">
               <a href="#oferta">Reservar</a>
             </Button>
           </nav>
           <div className="flex items-center gap-2 md:hidden">
-            <Button asChild size="sm" variant={solid ? "plum" : "onDark"}>
+            <Button asChild size="sm" variant="plum">
               <a href="#oferta">Reservar</a>
             </Button>
             <button
@@ -206,24 +202,24 @@ function Index() {
         {/* 1 · HERO */}
         <section
           id="inicio"
-          className="relative overflow-hidden bg-ink text-ivory sm:min-h-[720px] lg:min-h-[780px]"
+          className="relative overflow-hidden bg-lavender text-ink sm:min-h-[720px] lg:min-h-[780px]"
         >
           <div className="absolute inset-0">
             <img
               src={heroImage.url}
-              alt="Mujer con velo ciruela y halo dorado, con los ojos cerrados"
+              alt="Mujer con velo ciruela entre nubes lila y un halo dorado, con los ojos cerrados"
               fetchPriority="high"
               className="h-full w-full object-cover object-[88%_top] sm:object-[72%_center]"
             />
             <div
               aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-b from-ink/35 from-0% via-ink/30 via-40% to-ink/85 to-100% sm:bg-gradient-to-r sm:from-ink/90 sm:via-ink/35 sm:via-50% sm:to-transparent sm:to-100%"
+              className="absolute inset-0 bg-gradient-to-b from-white/60 from-0% via-white/55 via-45% to-white/80 to-100% sm:bg-gradient-to-r sm:from-white/85 sm:via-white/45 sm:via-55% sm:to-transparent sm:to-100% lg:from-white/70 lg:via-white/20 lg:via-50%"
             />
           </div>
           <div className="relative mx-auto flex max-w-7xl px-5 pb-14 pt-28 sm:min-h-[720px] sm:items-center sm:px-8 sm:pb-12 sm:pt-20 lg:min-h-[780px] lg:px-12">
-            <div className="max-w-[36rem] [text-shadow:0_1px_14px_oklch(0.203_0.087_306.3/0.55)] sm:[text-shadow:none]">
-              <p className="eyebrow text-gold">Lectura personalizada de Registros Akáshicos</p>
-              <h1 className="mt-4 text-[3.25rem] leading-[0.92] sm:text-[4.25rem] lg:text-[5.25rem]">
+            <div className="max-w-[36rem] [text-shadow:0_1px_16px_rgb(255_255_255/0.75)] sm:[text-shadow:none]">
+              <p className="eyebrow text-plum">Lectura personalizada de Registros Akáshicos</p>
+              <h1 className="mt-4 text-[3.25rem] leading-[0.92] text-burgundy sm:text-[4.25rem] lg:text-[5.25rem]">
                 TU CÓDIGO
                 <br />
                 <em>INVISIBLE</em>
@@ -231,7 +227,7 @@ function Index() {
               <p className="mt-7 max-w-md font-display text-[1.75rem] leading-[1.12] sm:text-[2.125rem]">
                 Has escuchado tantas voces que quizá has olvidado la tuya.
               </p>
-              <div className="mt-6 max-w-[20rem] space-y-3 text-base leading-relaxed text-ivory/90 sm:max-w-md sm:text-lg">
+              <div className="mt-6 max-w-[22rem] space-y-3 text-base font-medium leading-relaxed text-ink sm:max-w-md sm:text-lg sm:font-normal">
                 <p>
                   Te dicen qué hacer, qué es lo correcto, cuándo es el momento y hasta cómo deberías
                   sentirte.
@@ -241,7 +237,7 @@ function Index() {
                   después.
                 </p>
               </div>
-              <Button asChild variant="light" size="lg" className="mt-8 w-full sm:w-auto">
+              <Button asChild variant="plum" size="lg" className="mt-8 w-full sm:w-auto">
                 <a href="#oferta">Quiero descubrir mi código</a>
               </Button>
             </div>
