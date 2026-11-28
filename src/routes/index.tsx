@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
 import { canonicalUrl, siteConfig, whatsappContactUrl } from "@/lib/site-config";
 import { images } from "@/lib/images";
 
-const { heroDesktop, heroMobile, imagineImage, paolaImage, logoLight, logoDark } = images;
+const { heroImage, imagineImage, paolaImage, logoLight, logoDark } = images;
 
 const title = "Tu Código Invisible · Lectura de Registros Akáshicos | Paola Sanoja";
 const description =
@@ -122,7 +122,7 @@ const faqs = [
 
 const bookingSteps = [
   "Rellenas el formulario con tus datos.",
-  "Realizas el Bizum de 88 € y me envías el comprobante por WhatsApp.",
+  "Realizas el Bizum de 66 € y me envías el comprobante por WhatsApp.",
   "Yo misma te escribo para confirmar tu reserva y enviarte los siguientes pasos.",
 ] as const;
 
@@ -206,22 +206,21 @@ function Index() {
         {/* 1 · HERO */}
         <section
           id="inicio"
-          className="relative min-h-[760px] overflow-hidden bg-ink text-ivory sm:min-h-[720px] lg:min-h-[780px]"
+          className="relative overflow-hidden bg-ink text-ivory sm:min-h-[720px] lg:min-h-[780px]"
         >
-          <picture>
-            <source media="(max-width: 639px)" srcSet={heroMobile.url} />
+          <div className="relative h-[58vh] max-h-[520px] min-h-[360px] sm:absolute sm:inset-0 sm:h-full sm:max-h-none">
             <img
-              src={heroDesktop.url}
-              alt="Mujer envuelta en un velo color burdeos"
+              src={heroImage.url}
+              alt="Mujer con velo ciruela y halo dorado, con los ojos cerrados"
               fetchPriority="high"
-              className="absolute inset-0 h-full w-full object-cover"
+              className="h-full w-full object-cover object-[82%_30%] sm:object-[72%_center]"
             />
-          </picture>
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/25 to-ink/75 sm:bg-gradient-to-r sm:from-ink/80 sm:via-ink/35 sm:to-transparent"
-          />
-          <div className="relative mx-auto flex min-h-[760px] max-w-7xl items-start px-5 pb-12 pt-28 sm:min-h-[720px] sm:items-center sm:px-8 sm:pt-20 lg:min-h-[780px] lg:px-12">
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 bg-gradient-to-b from-ink/55 via-transparent to-ink sm:bg-gradient-to-r sm:from-ink/90 sm:via-ink/35 sm:to-transparent"
+            />
+          </div>
+          <div className="relative mx-auto -mt-24 flex max-w-7xl px-5 pb-14 sm:mt-0 sm:min-h-[720px] sm:items-center sm:px-8 sm:pb-12 sm:pt-20 lg:min-h-[780px] lg:px-12">
             <div className="max-w-[36rem]">
               <p className="eyebrow text-gold">Lectura personalizada de Registros Akáshicos</p>
               <h1 className="mt-4 text-[3.25rem] leading-[0.92] sm:text-[4.25rem] lg:text-[5.25rem]">
@@ -526,7 +525,9 @@ function Index() {
               </ul>
               <div className="mt-7 border-t border-taupe/40 pt-6">
                 <p className="eyebrow text-muted-foreground">Inversión</p>
-                <p className="mt-1 font-display text-[3.25rem] leading-none text-primary">88 €</p>
+                <p className="mt-1 font-display text-[3.25rem] leading-none text-primary">
+                  {siteConfig.products.base.price}
+                </p>
               </div>
               <Button asChild size="lg" className="mt-6 w-full">
                 <a href="#reservar">Quiero descubrir mi código</a>

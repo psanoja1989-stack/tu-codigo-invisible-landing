@@ -27,11 +27,11 @@ function Page() {
         { title: "Prestadora del servicio", body: legalIdentity() },
         {
           title: "Servicios y precios",
-          body: "Tu Código Invisible: 88 €. Incluye una conversación previa a la lectura, la lectura personalizada de Registros Akáshicos a distancia, la exploración de tus cinco capas, un informe PDF personalizado, preguntas de autoconocimiento, una práctica simbólica de integración, un mensaje de oráculo y un encuentro privado de integración de 30 minutos por videollamada.\nEl precio es final.",
+          body: "Tu Código Invisible: 66 €. Incluye una conversación previa a la lectura, la lectura personalizada de Registros Akáshicos a distancia, la exploración de tus cinco capas, un informe PDF personalizado, preguntas de autoconocimiento, una práctica simbólica de integración, un mensaje de oráculo y un encuentro privado de integración de 30 minutos por videollamada.\nEl precio es final.",
         },
         {
           title: "Cómo se contrata",
-          body: "1. Rellenas el formulario de reserva.\n2. Haces el Bizum de 88 € y me envías el comprobante por WhatsApp.\n3. Te escribo para confirmar la reserva y enviarte los siguientes pasos. La reserva queda confirmada cuando recibo el pago y te lo confirmo.",
+          body: "1. Rellenas el formulario de reserva.\n2. Haces el Bizum de 66 € y me envías el comprobante por WhatsApp.\n3. Te escribo para confirmar la reserva y enviarte los siguientes pasos. La reserva queda confirmada cuando recibo el pago y te lo confirmo.",
         },
         {
           title: "Prestación del servicio",

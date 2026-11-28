@@ -11,9 +11,9 @@ export const siteConfig = {
   canonicalBaseUrl: import.meta.env["VITE_SITE_URL"]?.replace(/\/$/, "") ?? "",
   products: {
     base: {
-      value: "Tu Código Invisible — 88 €",
+      value: "Tu Código Invisible — 66 €",
       name: "Tu Código Invisible",
-      price: "88 €",
+      price: "66 €",
       message:
         "Hola Paola, acabo de reservar Tu Código Invisible. Te envío mi comprobante por aquí 🤍",
     },
