@@ -144,7 +144,7 @@ function Index() {
   return (
     <div className="bg-background text-foreground">
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${solid ? "border-b border-taupe/30 bg-background/95 text-foreground backdrop-blur-sm" : "text-ivory"}`}
+        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${solid ? "border-b border-lavender/60 bg-white/95 text-plum backdrop-blur-sm" : "text-ivory"}`}
       >
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
           <a
@@ -164,12 +164,12 @@ function Index() {
                 {label}
               </a>
             ))}
-            <Button asChild variant={scrolled ? "default" : "onDark"}>
+            <Button asChild variant={scrolled ? "plum" : "onDark"}>
               <a href="#oferta">Reservar</a>
             </Button>
           </nav>
           <div className="flex items-center gap-2 md:hidden">
-            <Button asChild size="sm" variant={solid ? "default" : "onDark"}>
+            <Button asChild size="sm" variant={solid ? "plum" : "onDark"}>
               <a href="#oferta">Reservar</a>
             </Button>
             <button
@@ -186,14 +186,14 @@ function Index() {
         {menuOpen && (
           <nav
             aria-label="Navegación móvil"
-            className="border-t border-taupe/30 bg-background px-5 py-5 md:hidden"
+            className="border-t border-lavender/60 bg-white px-5 py-5 md:hidden"
           >
             {[...navLinks, ["Reservar", "#oferta"] as const].map(([label, href]) => (
               <a
                 key={href}
                 href={href}
                 onClick={() => setMenuOpen(false)}
-                className="block min-h-11 py-2 font-display text-3xl text-primary"
+                className="block min-h-11 py-2 font-display text-3xl text-plum"
               >
                 {label}
               </a>
@@ -208,19 +208,19 @@ function Index() {
           id="inicio"
           className="relative overflow-hidden bg-ink text-ivory sm:min-h-[720px] lg:min-h-[780px]"
         >
-          <div className="relative h-[58vh] max-h-[520px] min-h-[360px] sm:absolute sm:inset-0 sm:h-full sm:max-h-none">
+          <div className="absolute inset-0">
             <img
               src={heroImage.url}
               alt="Mujer con velo ciruela y halo dorado, con los ojos cerrados"
               fetchPriority="high"
-              className="h-full w-full object-cover object-[82%_30%] sm:object-[72%_center]"
+              className="h-full w-full object-cover object-[88%_top] sm:object-[72%_center]"
             />
             <div
               aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-b from-ink/55 via-transparent to-ink sm:bg-gradient-to-r sm:from-ink/90 sm:via-ink/35 sm:to-transparent"
+              className="absolute inset-0 bg-gradient-to-b from-ink/50 from-0% via-ink/45 via-35% to-ink to-60% sm:bg-gradient-to-r sm:from-ink/90 sm:via-ink/35 sm:via-50% sm:to-transparent sm:to-100%"
             />
           </div>
-          <div className="relative mx-auto -mt-24 flex max-w-7xl px-5 pb-14 sm:mt-0 sm:min-h-[720px] sm:items-center sm:px-8 sm:pb-12 sm:pt-20 lg:min-h-[780px] lg:px-12">
+          <div className="relative mx-auto flex max-w-7xl px-5 pb-14 pt-[34svh] sm:min-h-[720px] sm:items-center sm:px-8 sm:pb-12 sm:pt-20 lg:min-h-[780px] lg:px-12">
             <div className="max-w-[36rem]">
               <p className="eyebrow text-gold">Lectura personalizada de Registros Akáshicos</p>
               <h1 className="mt-4 text-[3.25rem] leading-[0.92] sm:text-[4.25rem] lg:text-[5.25rem]">
