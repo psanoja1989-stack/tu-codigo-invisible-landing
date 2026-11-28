@@ -8,7 +8,6 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
-import { BookingForm } from "@/components/BookingForm";
 import { cn } from "@/lib/utils";
 import { canonicalUrl, siteConfig, whatsappContactUrl } from "@/lib/site-config";
 import { images } from "@/lib/images";
@@ -114,17 +113,16 @@ const faqs = [
     "¿Me dirás qué camino elegir?",
     "No. La lectura ofrece perspectivas para reflexionar. Las decisiones siguen siendo tuyas.",
   ],
-  [
-    "¿Cómo reservo?",
-    "Rellenas el formulario, realizas el Bizum y me envías el comprobante por WhatsApp. Después yo misma te escribo para confirmar la reserva y enviarte los siguientes pasos.",
-  ],
+  ["¿Cómo reservo?", "Escríbeme por WhatsApp y te contaré los siguientes pasos."],
 ] as const;
 
 const bookingSteps = [
-  "Rellenas el formulario con tus datos.",
-  "Realizas el Bizum de 66 € y me envías el comprobante por WhatsApp.",
-  "Yo misma te escribo para confirmar tu reserva y enviarte los siguientes pasos.",
+  "Me escribes por WhatsApp.",
+  "Hablamos de tu momento y te confirmo los siguientes pasos.",
+  "Haces el Bizum de 66 € y reservamos tu lectura.",
 ] as const;
+
+const whatsappLink = { href: whatsappContactUrl(), target: "_blank", rel: "noreferrer" } as const;
 
 const navLinks = [
   ["El método", "#metodo"],
@@ -161,12 +159,12 @@ function Index() {
               </a>
             ))}
             <Button asChild variant="plum">
-              <a href="#oferta">Reservar</a>
+              <a {...whatsappLink}>Reservar</a>
             </Button>
           </nav>
           <div className="flex items-center gap-2 md:hidden">
             <Button asChild size="sm" variant="plum">
-              <a href="#oferta">Reservar</a>
+              <a {...whatsappLink}>Reservar</a>
             </Button>
             <button
               type="button"
@@ -184,7 +182,7 @@ function Index() {
             aria-label="Navegación móvil"
             className="border-t border-lavender/60 bg-white px-5 py-5 md:hidden"
           >
-            {[...navLinks, ["Reservar", "#oferta"] as const].map(([label, href]) => (
+            {navLinks.map(([label, href]) => (
               <a
                 key={href}
                 href={href}
@@ -194,6 +192,9 @@ function Index() {
                 {label}
               </a>
             ))}
+            <a {...whatsappLink} className="block min-h-11 py-2 font-display text-3xl text-plum">
+              Reservar
+            </a>
           </nav>
         )}
       </header>
@@ -238,7 +239,7 @@ function Index() {
                 </p>
               </div>
               <Button asChild variant="plum" size="lg" className="mt-8 w-full sm:w-auto">
-                <a href="#oferta">Quiero descubrir mi código</a>
+                <a {...whatsappLink}>Quiero descubrir mi código</a>
               </Button>
             </div>
           </div>
@@ -526,10 +527,10 @@ function Index() {
                 </p>
               </div>
               <Button asChild size="lg" className="mt-6 w-full">
-                <a href="#reservar">Quiero descubrir mi código</a>
+                <a {...whatsappLink}>Quiero descubrir mi código</a>
               </Button>
               <p className="mt-4 text-center text-sm leading-relaxed text-muted-foreground">
-                Rellenas el formulario, haces el Bizum y yo misma te escribo para confirmar.
+                Reservas por WhatsApp.
               </p>
             </div>
           </div>
@@ -547,7 +548,7 @@ function Index() {
           </div>
         </Section>
 
-        {/* RESERVA · FORMULARIO NETLIFY */}
+        {/* RESERVA · WHATSAPP */}
         <Section id="reservar" className="bg-blush">
           <div className={narrow}>
             <h2 className="section-title text-primary">RESERVAR ES ASÍ DE SIMPLE</h2>
@@ -559,9 +560,9 @@ function Index() {
                 </li>
               ))}
             </ol>
-            <div className="mt-10 rounded-[1.75rem] bg-ivory p-6 sm:p-10">
-              <BookingForm />
-            </div>
+            <Button asChild size="lg" className="mt-9 w-full sm:w-auto">
+              <a {...whatsappLink}>Quiero descubrir mi código</a>
+            </Button>
           </div>
         </Section>
       </main>
@@ -580,9 +581,7 @@ function Index() {
             <nav aria-label="Contacto" className="flex flex-col gap-2">
               {siteConfig.instagramUrl && <a href={siteConfig.instagramUrl}>Instagram</a>}
               {siteConfig.email && <a href={`mailto:${siteConfig.email}`}>Email</a>}
-              <a href={whatsappContactUrl()} target="_blank" rel="noreferrer">
-                WhatsApp
-              </a>
+              <a {...whatsappLink}>WhatsApp</a>
             </nav>
             <nav aria-label="Legal" className="flex flex-col gap-2">
               <a href="/aviso-legal">Aviso legal</a>

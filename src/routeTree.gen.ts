@@ -12,7 +12,6 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AvisoLegalRouteImport } from './routes/aviso-legal'
 import { Route as CondicionesDeContratacionRouteImport } from './routes/condiciones-de-contratacion'
-import { Route as GraciasRouteImport } from './routes/gracias'
 import { Route as PoliticaDeCookiesRouteImport } from './routes/politica-de-cookies'
 import { Route as PoliticaDePrivacidadRouteImport } from './routes/politica-de-privacidad'
 
@@ -32,11 +31,6 @@ const CondicionesDeContratacionRoute =
     path: '/condiciones-de-contratacion',
     getParentRoute: () => rootRouteImport,
   } as any)
-const GraciasRoute = GraciasRouteImport.update({
-  id: '/gracias',
-  path: '/gracias',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const PoliticaDeCookiesRoute = PoliticaDeCookiesRouteImport.update({
   id: '/politica-de-cookies',
   path: '/politica-de-cookies',
@@ -52,7 +46,6 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/aviso-legal': typeof AvisoLegalRoute
   '/condiciones-de-contratacion': typeof CondicionesDeContratacionRoute
-  '/gracias': typeof GraciasRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidad': typeof PoliticaDePrivacidadRoute
 }
@@ -60,7 +53,6 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/aviso-legal': typeof AvisoLegalRoute
   '/condiciones-de-contratacion': typeof CondicionesDeContratacionRoute
-  '/gracias': typeof GraciasRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidad': typeof PoliticaDePrivacidadRoute
 }
@@ -69,7 +61,6 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/aviso-legal': typeof AvisoLegalRoute
   '/condiciones-de-contratacion': typeof CondicionesDeContratacionRoute
-  '/gracias': typeof GraciasRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidad': typeof PoliticaDePrivacidadRoute
 }
@@ -79,7 +70,6 @@ export interface FileRouteTypes {
     | '/'
     | '/aviso-legal'
     | '/condiciones-de-contratacion'
-    | '/gracias'
     | '/politica-de-cookies'
     | '/politica-de-privacidad'
   fileRoutesByTo: FileRoutesByTo
@@ -87,7 +77,6 @@ export interface FileRouteTypes {
     | '/'
     | '/aviso-legal'
     | '/condiciones-de-contratacion'
-    | '/gracias'
     | '/politica-de-cookies'
     | '/politica-de-privacidad'
   id:
@@ -95,7 +84,6 @@ export interface FileRouteTypes {
     | '/'
     | '/aviso-legal'
     | '/condiciones-de-contratacion'
-    | '/gracias'
     | '/politica-de-cookies'
     | '/politica-de-privacidad'
   fileRoutesById: FileRoutesById
@@ -104,7 +92,6 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AvisoLegalRoute: typeof AvisoLegalRoute
   CondicionesDeContratacionRoute: typeof CondicionesDeContratacionRoute
-  GraciasRoute: typeof GraciasRoute
   PoliticaDeCookiesRoute: typeof PoliticaDeCookiesRoute
   PoliticaDePrivacidadRoute: typeof PoliticaDePrivacidadRoute
 }
@@ -132,13 +119,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CondicionesDeContratacionRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/gracias': {
-      id: '/gracias'
-      path: '/gracias'
-      fullPath: '/gracias'
-      preLoaderRoute: typeof GraciasRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/politica-de-cookies': {
       id: '/politica-de-cookies'
       path: '/politica-de-cookies'
@@ -160,7 +140,6 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AvisoLegalRoute: AvisoLegalRoute,
   CondicionesDeContratacionRoute: CondicionesDeContratacionRoute,
-  GraciasRoute: GraciasRoute,
   PoliticaDeCookiesRoute: PoliticaDeCookiesRoute,
   PoliticaDePrivacidadRoute: PoliticaDePrivacidadRoute,
 }

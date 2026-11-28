@@ -31,7 +31,7 @@ function Page() {
         },
         {
           title: "Cómo se contrata",
-          body: "1. Rellenas el formulario de reserva.\n2. Haces el Bizum de 66 € y me envías el comprobante por WhatsApp.\n3. Te escribo para confirmar la reserva y enviarte los siguientes pasos. La reserva queda confirmada cuando recibo el pago y te lo confirmo.",
+          body: "1. Me escribes por WhatsApp.\n2. Hablamos de tu momento y te confirmo los siguientes pasos.\n3. Haces el Bizum de 66 € y me envías el comprobante. La reserva queda confirmada cuando recibo el pago y te lo confirmo.",
         },
         {
           title: "Prestación del servicio",
