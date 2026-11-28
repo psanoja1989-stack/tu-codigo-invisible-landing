@@ -217,11 +217,11 @@ function Index() {
             />
             <div
               aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-b from-ink/50 from-0% via-ink/45 via-35% to-ink to-60% sm:bg-gradient-to-r sm:from-ink/90 sm:via-ink/35 sm:via-50% sm:to-transparent sm:to-100%"
+              className="absolute inset-0 bg-gradient-to-b from-ink/35 from-0% via-ink/30 via-40% to-ink/85 to-100% sm:bg-gradient-to-r sm:from-ink/90 sm:via-ink/35 sm:via-50% sm:to-transparent sm:to-100%"
             />
           </div>
-          <div className="relative mx-auto flex max-w-7xl px-5 pb-14 pt-[34svh] sm:min-h-[720px] sm:items-center sm:px-8 sm:pb-12 sm:pt-20 lg:min-h-[780px] lg:px-12">
-            <div className="max-w-[36rem]">
+          <div className="relative mx-auto flex max-w-7xl px-5 pb-14 pt-28 sm:min-h-[720px] sm:items-center sm:px-8 sm:pb-12 sm:pt-20 lg:min-h-[780px] lg:px-12">
+            <div className="max-w-[36rem] [text-shadow:0_1px_14px_oklch(0.203_0.087_306.3/0.55)] sm:[text-shadow:none]">
               <p className="eyebrow text-gold">Lectura personalizada de Registros Akáshicos</p>
               <h1 className="mt-4 text-[3.25rem] leading-[0.92] sm:text-[4.25rem] lg:text-[5.25rem]">
                 TU CÓDIGO

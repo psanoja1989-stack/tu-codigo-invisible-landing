@@ -97,7 +97,7 @@
   --burgundy: oklch(0.284 0.115 321.4);
   --ink: oklch(0.203 0.087 306.3);
   --gold: oklch(0.694 0.088 80.7);
-  --background: var(--ivory);
+  --background: oklch(1 0 0);
   --foreground: var(--ink);
   --card: oklch(0.964 0.012 75.4);
   --card-foreground: var(--ink);
