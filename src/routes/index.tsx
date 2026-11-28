@@ -219,11 +219,11 @@ function Index() {
           </picture>
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-b from-ink/55 via-ink/20 to-ink/65 sm:bg-gradient-to-r sm:from-ink/70 sm:via-ink/25 sm:to-transparent"
+            className="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/25 to-ink/75 sm:bg-gradient-to-r sm:from-ink/80 sm:via-ink/35 sm:to-transparent"
           />
           <div className="relative mx-auto flex min-h-[760px] max-w-7xl items-start px-5 pb-12 pt-28 sm:min-h-[720px] sm:items-center sm:px-8 sm:pt-20 lg:min-h-[780px] lg:px-12">
             <div className="max-w-[36rem]">
-              <p className="eyebrow text-blush">Lectura personalizada de Registros Akáshicos</p>
+              <p className="eyebrow text-gold">Lectura personalizada de Registros Akáshicos</p>
               <h1 className="mt-4 text-[3.25rem] leading-[0.92] sm:text-[4.25rem] lg:text-[5.25rem]">
                 TU CÓDIGO
                 <br />
@@ -257,8 +257,10 @@ function Index() {
               rondándote la cabeza?
             </p>
             <p className="mt-8 font-display text-[2rem] leading-[1.08] text-primary text-balance sm:text-[2.75rem]">
-              Hay mucho más de ti de lo que siempre te han contado.{" "}
-              <em>¿Te atreves a descubrirlo?</em>
+              Hay mucho más de ti de lo que siempre te han contado.
+              <span className="hand mt-3 block text-[2.25rem] text-plum sm:text-[2.75rem]">
+                ¿Te atreves a descubrirlo?
+              </span>
             </p>
             <p className="mx-auto mt-8 max-w-xl text-base leading-relaxed sm:text-lg">
               Tu Código Invisible es una experiencia de Registros Akáshicos para explorar tu
@@ -277,17 +279,17 @@ function Index() {
             <h2 className="section-title text-primary">HAY UNA VIDA QUE QUIERES.</h2>
             <div className="mt-8 space-y-5 font-display text-[1.5rem] leading-[1.25] sm:text-[1.875rem]">
               <p>
-                Una en la que puedas <em className="text-primary">elegir sin pedir permiso</em>,
+                Una en la que puedas <em className="text-plum">elegir sin pedir permiso</em>,
                 atreverte a probar lo que te ilusiona y dejar de ponerte siempre en último lugar.
               </p>
               <p>
-                Pero ahí están <em className="text-primary">los «deberías»</em>, las expectativas,
-                los consejos que nadie pidió y esas historias que llevas tanto tiempo repitiendo que
-                ya parecen parte de ti.
+                Pero ahí están <em className="text-plum">los «deberías»</em>, las expectativas, los
+                consejos que nadie pidió y esas historias que llevas tanto tiempo repitiendo que ya
+                parecen parte de ti.
               </p>
               <p>
                 Y entre tanto ruido, lo que tú quieres{" "}
-                <em className="text-primary">se va quedando bajito</em>.
+                <em className="text-plum">se va quedando bajito</em>.
               </p>
             </div>
             <p className="mt-10 border-t border-primary/25 pt-8 font-display text-[1.75rem] leading-[1.15] text-primary text-balance sm:text-[2.125rem]">
@@ -314,7 +316,7 @@ function Index() {
             </div>
 
             <h3 className="mt-14 flex items-center gap-4 font-sans text-sm font-semibold tracking-[0.14em] text-primary">
-              <span aria-hidden="true" className="h-px w-10 bg-lavender" />
+              <span aria-hidden="true" className="h-px w-10 bg-periwinkle/60" />
               CINCO CAPAS. CINCO PUERTAS.
             </h3>
             <ol className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
@@ -322,7 +324,7 @@ function Index() {
                 <li
                   key={number}
                   className={cn(
-                    "flex h-full flex-col rounded-[1.5rem] border border-lavender/45 bg-card p-6 shadow-[0_18px_40px_-32px_oklch(0.263_0.104_18.1/0.45)]",
+                    "flex h-full flex-col rounded-[1.5rem] bg-lavender/70 p-6 shadow-[0_18px_40px_-32px_oklch(0.203_0.087_306.3/0.5)]",
                     i < 3 ? "lg:col-span-2" : "lg:col-span-3",
                     i === 4 && "sm:col-span-2",
                   )}
@@ -330,11 +332,11 @@ function Index() {
                   <div className="flex items-baseline gap-3">
                     <span
                       aria-hidden="true"
-                      className="font-display text-[2.25rem] leading-none text-lavender"
+                      className="font-display text-[2.25rem] leading-none text-periwinkle"
                     >
                       {number}
                     </span>
-                    <span aria-hidden="true" className="text-[0.625rem] text-lavender">
+                    <span aria-hidden="true" className="text-[0.625rem] text-periwinkle">
                       ✦
                     </span>
                     <p className="eyebrow text-primary">{name}</p>
@@ -353,7 +355,7 @@ function Index() {
         </Section>
 
         {/* 4 · IMAGINA ESTO */}
-        <section id="imagina" className="grid scroll-mt-20 bg-blush lg:grid-cols-2">
+        <section id="imagina" className="grid scroll-mt-20 bg-lavender lg:grid-cols-2">
           <img
             src={imagineImage.url}
             alt="Mujer caminando libre junto al mar al atardecer"
@@ -393,12 +395,12 @@ function Index() {
                     </li>
                   ))}
                 </ul>
-                <p className="mt-9 font-display text-[1.5rem] italic leading-[1.2] text-primary sm:text-[1.75rem]">
+                <p className="hand mt-9 text-[1.875rem] text-plum sm:text-[2.125rem]">
                   Y no, no tienes que estar atravesando una crisis existencial para querer conocerte
                   más.
                 </p>
               </div>
-              <aside className="self-start rounded-[1.75rem] bg-burgundy p-7 text-ivory sm:p-9 lg:mt-24">
+              <aside className="self-start rounded-[1.75rem] bg-gradient-to-br from-burgundy to-ink p-7 text-ivory sm:p-9 lg:mt-24">
                 <h2 className="font-display text-[2rem] leading-none sm:text-[2.375rem]">
                   NO ES PARA TI SI...
                 </h2>
@@ -406,7 +408,7 @@ function Index() {
                   Esperas que alguien prediga tu futuro, te diga qué decisiones tomar o tenga todas
                   las respuestas por ti.
                 </p>
-                <p className="mt-5 font-display text-[1.5rem] italic leading-snug text-blush">
+                <p className="hand mt-5 text-[2rem] text-gold">
                   Bastantes voces hay ya opinando sobre tu vida.
                 </p>
               </aside>
@@ -478,9 +480,9 @@ function Index() {
               {experienceSteps.map(([number, heading, body]) => (
                 <li
                   key={number}
-                  className="flex h-full flex-col rounded-[1.5rem] border border-taupe/30 bg-card p-6 shadow-[0_18px_40px_-32px_oklch(0.263_0.104_18.1/0.45)] sm:p-7"
+                  className="flex h-full flex-col rounded-[1.5rem] border border-taupe/30 bg-card p-6 shadow-[0_18px_40px_-32px_oklch(0.203_0.087_306.3/0.5)] sm:p-7"
                 >
-                  <span className="font-display text-[2rem] leading-none text-primary/70">
+                  <span className="font-display text-[2rem] leading-none text-periwinkle">
                     {number}
                   </span>
                   <h3 className="eyebrow mt-4 text-primary">{heading}</h3>
@@ -500,7 +502,7 @@ function Index() {
         </Section>
 
         {/* 8 · OFERTA */}
-        <Section id="oferta" className="bg-burgundy text-ivory">
+        <Section id="oferta" className="bg-gradient-to-b from-burgundy to-ink text-ivory">
           <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[1fr_1.1fr] lg:items-center lg:gap-16">
             <div>
               <h2 className="section-title">¿Y SI TE ATREVES A DESCUBRIR TU CÓDIGO?</h2>
@@ -624,7 +626,7 @@ function Sparkle({ className }: { className?: string | undefined }) {
   return (
     <span
       aria-hidden="true"
-      className={cn("mt-[0.4em] shrink-0 text-[0.75rem] leading-none text-primary/70", className)}
+      className={cn("mt-[0.4em] shrink-0 text-[0.75rem] leading-none text-plum", className)}
     >
       ✦
     </span>
